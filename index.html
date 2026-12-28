@@ -53,13 +53,33 @@ container /*this is where your boxes will learn how to behave, this is your pare
  padding: 5px;
 }
 
-</style> 
+	<style>
+@keyframes slide {
+0% {
+background-position-x: 0%;
+}
+100% {
+background-position-x: 300vw;
+}
+}
+
+.text {
+background-size: 300vw 300vw;
+text-align: -webkit-center;
+background: repeating-linear-gradient(-45deg, red 0%, yellow 7.14%, #0f0 14.28%, #0ff 21.42%, cyan 28.56%, blue 35.7%, magenta 42.84%, red 50%);
+
+-webkit-animation: 'slide' 10s infinite linear forwards;
+-webkit-text-fill-color: transparent;
+-webkit-background-clip: text;
+}
+</style>
+
 </head>
 <body>
 
 <center><img src="https://64.media.tumblr.com/016f4ba9f6e6f80f638a6f2338cafbd0/ffd986fb3dfe8817-12/s1280x1920/6d9f69cba6428abe6339a1979cb0018483086319.gifv" width="px" height="px"></center>
 
-<center><header><h1>Random Links</h1></header></center>
+<div class="text"><center><header><h1>Random Links</h1></header></center>
 
 	<container>
 
